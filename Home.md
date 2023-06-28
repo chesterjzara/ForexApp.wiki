@@ -12,7 +12,17 @@ Setup Git In Eclipse:
 
 Clone this repo to an Eclipse Project
 * https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/How-to-import-a-Maven-project-from-GitHub-into-Eclipse
-    * 
+    * ![image](https://github.com/chesterjzara/ForexApp/assets/6488513/9d0b082e-084f-4e70-a0c1-1372e07b5f7b)
+    * Import –> Projects from Git (with smart import)
+    * ![image](https://github.com/chesterjzara/ForexApp/assets/6488513/67354ad8-3847-43f3-8c62-d00253326b13)
+    * ![image](https://github.com/chesterjzara/ForexApp/assets/6488513/f2524c49-eb6d-4344-a0f0-765e9da40d24)
+        * Paste in the URI copied from the repo
+        * Use your github logins as the user
+        * Use the token create above as your password
+
+Maven Setup Needed:
+* [The trick to add maven dependency||Enable index downloads in Eclipse for Maven dependency search?](https://www.youtube.com/watch?v=yHuMJffPxgM)
+* Then in Maven Repositories right-click > Rebuild Index
 
 
 
