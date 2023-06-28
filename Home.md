@@ -31,6 +31,7 @@ Welcome to the ForexApp wiki!
 
 ### Add Maven dependency
 * https://stackoverflow.com/questions/9164893/how-do-i-add-a-maven-dependency-in-eclipse
+* https://www.youtube.com/watch?v=yHuMJffPxgM
 
 # Random info for my initial setup.... may or may not be useful later
 * Push to Github - [How to push Eclipse Project to GitHub | Share Eclipse Project to GitHub](https://www.youtube.com/watch?v=B2N1AKIQfnY)
