@@ -29,7 +29,8 @@ Welcome to the ForexApp wiki!
 * [The trick to add maven dependency||Enable index downloads in Eclipse for Maven dependency search?](https://www.youtube.com/watch?v=yHuMJffPxgM)
 * Then in Maven Repositories right-click > Rebuild Index
 
-
+### Add Maven dependency
+* https://stackoverflow.com/questions/9164893/how-do-i-add-a-maven-dependency-in-eclipse
 
 # Random info for my initial setup.... may or may not be useful later
 * Push to Github - [How to push Eclipse Project to GitHub | Share Eclipse Project to GitHub](https://www.youtube.com/watch?v=B2N1AKIQfnY)
