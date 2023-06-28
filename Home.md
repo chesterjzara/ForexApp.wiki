@@ -31,7 +31,7 @@ Welcome to the ForexApp wiki!
 
 
 
-Random info for my initial setup....
+# Random info for my initial setup.... may or may not be useful later
 * Push to Github - [How to push Eclipse Project to GitHub | Share Eclipse Project to GitHub](https://www.youtube.com/watch?v=B2N1AKIQfnY)
 
 
